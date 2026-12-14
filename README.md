@@ -54,7 +54,5 @@ The UniFi Switch Ultra is mounted on the upper shelf and provides network connec
 
 ---
 
-> **Hardware sponsorship**  
+> **[Hardware sponsorship from DeskPi Store](https://deskpi.com/)**  
 > The racks used in this project were provided by DeskPi, a company offering compact rack systems in various form factors and related accessories. The sponsorship did not influence the project's design decisions, technical evaluation, or opinions.
-
-[DeskPi Store](https://deskpi.com/)
